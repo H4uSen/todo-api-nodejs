@@ -12,6 +12,7 @@ const app = express();
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(express.Router());
+
 app.use((error, req, res, next) => {
     console.error(error.stack);
     res.send('There was an error processing your request.');
